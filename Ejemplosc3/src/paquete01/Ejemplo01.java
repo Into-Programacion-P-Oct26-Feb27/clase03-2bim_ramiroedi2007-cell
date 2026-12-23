@@ -38,3 +38,6 @@ public class Ejemplo01 {
     }
     
 }
+/*
+el punto .length nos muestra el numero de filas de la matriz.
+*/
